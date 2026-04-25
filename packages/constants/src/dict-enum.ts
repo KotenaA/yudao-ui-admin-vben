@@ -39,6 +39,26 @@ const INFRA_DICT = {
   INFRA_OPERATE_TYPE: 'infra_operate_type',
 } as const;
 
+/** ========== EDU - 教务模块 ========== */
+const EDU_DICT = {
+  EDU_DAILY_REPORT_STATUS: 'edu_daily_report_status',
+  EDU_SCORE_LEVEL: 'edu_score_level',
+  EDU_COMPLETION_STATUS: 'edu_completion_status',
+  EDU_CORRECTION_STATUS: 'edu_correction_status',
+  EDU_MEAL_STATUS: 'edu_meal_status',
+  EDU_STAR_TYPE: 'edu_star_type',
+  EDU_STUDENT_STATUS: 'edu_student_status',
+  EDU_TEACHER_CLASS_ROLE: 'edu_teacher_class_role',
+  EDU_FEEDBACK_TYPE: 'edu_feedback_type',
+  EDU_PARENT_FEEDBACK_STATUS: 'edu_parent_feedback_status',
+  EDU_SOP_TYPE: 'edu_sop_type',
+  EDU_SOP_STEP_ROLE: 'edu_sop_step_role',
+  EDU_LEARNING_REPORT_TYPE: 'edu_learning_report_type',
+  EDU_LEARNING_REPORT_STATUS: 'edu_learning_report_status',
+  EDU_REPORT_TEMPLATE_TYPE: 'edu_report_template_type',
+  EDU_METRIC_TYPE: 'edu_metric_type',
+} as const;
+
 /** ========== BPM - 工作流模块 ========== */
 const BPM_DICT = {
   BPM_MODEL_FORM_TYPE: 'bpm_model_form_type', // BPM 模型表单类型
@@ -180,6 +200,7 @@ const DICT_TYPE = {
   ...AI_DICT,
   ...BPM_DICT,
   ...CRM_DICT,
+  ...EDU_DICT,
   ...ERP_DICT,
   ...INFRA_DICT,
   ...IOT_DICT,
